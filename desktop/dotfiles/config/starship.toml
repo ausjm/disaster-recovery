@@ -1,0 +1,25 @@
+format = """
+$username\
+$directory\
+$git_branch\
+$git_status\
+$character"""
+
+[directory]
+truncation_length = 3       # Shows up to 5 directory tiers before truncating
+truncation_symbol = "…/"   # Symbol used to represent truncated folders
+
+[git_branch]
+disabled = true
+
+[git_status]
+disabled = true
+
+[git_commit]
+disabled = true
+
+[git_state]
+disabled = true
+
+[git_metrics]
+disabled = true

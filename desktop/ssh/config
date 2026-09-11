@@ -1,0 +1,16 @@
+Host proxmox
+	HostName 192.168.10.2
+	Port 2211
+	User austin
+	IdentityFile ~/.ssh/home_rsa_4096
+
+Host docker
+	HostName 192.168.10.5
+	User docker
+	IdentityFile ~/.ssh/home_rsa_4096
+	IdentitiesOnly yes
+
+Host github.com
+	HostName github.com
+	User git
+	IdentityFile ~/.ssh/github
